@@ -3,184 +3,715 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Premium AI Domains For Sale</title>
+    <title>Private Digital Vault — Curated .AI Acquisitions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+        :root {
+            --bg-void: #050507;
+            --surface: rgba(14, 15, 20, 0.78);
+            --surface-solid: #0d0e13;
+            --gold: #d4af37;
+            --gold-soft: #f0d87d;
+            --gold-dim: rgba(212, 175, 55, 0.22);
+            --text-main: #f4f2ec;
+            --text-muted: #9a968b;
+            --border: rgba(212, 175, 55, 0.18);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        html { scroll-behavior: smooth; }
+
         body {
-            background: linear-gradient(135deg, #0b1120 0%, #1e293b 100%);
-            color: #f8fafc;
+            background-color: var(--bg-void);
+            color: var(--text-main);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
             min-height: 100vh;
+            overflow-x: hidden;
+            line-height: 1.65;
+            position: relative;
+        }
+
+        /* Animated Ambient Background Loops */
+        .ambient-bg {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            overflow: hidden;
+            pointer-events: none;
+            background: radial-gradient(circle at 50% 0%, #11121a 0%, #050507 65%);
+        }
+
+        .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(110px);
+            opacity: 0.22;
+            animation: drift 22s ease-in-out infinite alternate;
+        }
+        .orb-1 {
+            width: 520px; height: 520px;
+            background: radial-gradient(circle, #b8860b 0%, transparent 70%);
+            top: -12%; left: -8%;
+            animation-duration: 24s;
+        }
+        .orb-2 {
+            width: 460px; height: 460px;
+            background: radial-gradient(circle, #1e3a5f 0%, transparent 70%);
+            bottom: 8%; right: -10%;
+            animation-duration: 28s;
+            animation-delay: -6s;
+        }
+        .orb-3 {
+            width: 360px; height: 360px;
+            background: radial-gradient(circle, #d4af37 0%, transparent 70%);
+            top: 48%; left: 42%;
+            opacity: 0.1;
+            animation-duration: 32s;
+            animation-delay: -10s;
+        }
+
+        @keyframes drift {
+            0% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(45px, -35px) scale(1.08); }
+            100% { transform: translate(-35px, 40px) scale(0.95); }
+        }
+
+        /* Subtle Grain Texture Overlay */
+        .grain {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            opacity: 0.04;
+            background-image: radial-gradient(#ffffff 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+
+        .container {
+            position: relative;
+            z-index: 2;
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header / Hero */
+        header {
+            padding: 90px 0 60px;
+            text-align: center;
+        }
+
+        .crest {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 18px;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            background: rgba(212, 175, 55, 0.06);
+            font-size: 0.72rem;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: var(--gold-soft);
+            margin-bottom: 28px;
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.08);
+        }
+
+        .pulse-dot {
+            width: 7px; height: 7px;
+            background: var(--gold);
+            border-radius: 50%;
+            box-shadow: 0 0 12px var(--gold);
+            animation: pulse 2.4s infinite ease-in-out;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.4; transform: scale(0.75); }
+        }
+
+        h1 {
+            font-family: 'Cinzel', Georgia, serif;
+            font-size: clamp(2.1rem, 5vw, 3.8rem);
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            line-height: 1.2;
+            margin-bottom: 18px;
+            background: linear-gradient(120deg, #ffffff 10%, var(--gold-soft) 50%, #c8a232 90%);
+            background-size: 220% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmer 9s linear infinite;
+        }
+
+        @keyframes shimmer {
+            0% { background-position: 0% center; }
+            100% { background-position: 220% center; }
+        }
+
+        .hero-sub {
+            max-width: 640px;
+            margin: 0 auto;
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            font-weight: 300;
+        }
+
+        .divider-line {
+            width: 90px;
+            height: 1px;
+            margin: 42px auto 0;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            opacity: 0.65;
+        }
+
+        /* Domain Showcase Sections */
+        .showcase {
+            display: flex;
+            flex-direction: column;
+            gap: 44px;
+            padding: 30px 0 80px;
+        }
+
+        .domain-card {
+            position: relative;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 46px 42px;
+            backdrop-filter: blur(18px);
+            box-shadow:
+                0 30px 80px -20px rgba(0, 0, 0, 0.9),
+                inset 0 1px 0 rgba(255, 255, 255, 0.05);
+            overflow: hidden;
+            transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.45s ease, box-shadow 0.45s ease;
+        }
+
+        .domain-card::before {
+            content: "";
+            position: absolute;
+            top: 0; left: -120%;
+            width: 60%; height: 100%;
+            background: linear-gradient(110deg, transparent, rgba(212, 175, 55, 0.06), transparent);
+            transform: skewX(-22deg);
+            animation: cardSweep 11s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        .domain-card:nth-child(2)::before { animation-delay: 3.5s; }
+        .domain-card:nth-child(3)::before { animation-delay: 7s; }
+
+        @keyframes cardSweep {
+            0%, 70% { left: -120%; }
+            100% { left: 180%; }
+        }
+
+        .domain-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(212, 175, 55, 0.48);
+            box-shadow:
+                0 40px 100px -20px rgba(0, 0, 0, 0.95),
+                0 0 40px rgba(212, 175, 55, 0.09),
+                inset 0 1px 0 rgba(212, 175, 55, 0.2);
+        }
+
+        .card-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 22px;
+        }
+
+        .asset-index {
+            font-family: 'Cinzel', serif;
+            font-size: 0.78rem;
+            letter-spacing: 3px;
+            color: var(--gold);
+            text-transform: uppercase;
+        }
+
+        .asset-status {
+            font-size: 0.72rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #dcd8ce;
+            padding: 6px 14px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .domain-title {
+            font-family: 'Cinzel', Georgia, serif;
+            font-size: clamp(2rem, 4vw, 3.1rem);
+            font-weight: 600;
+            letter-spacing: 1px;
+            color: #ffffff;
+            margin-bottom: 14px;
+            text-shadow: 0 8px 30px rgba(0, 0, 0, 0.7);
+        }
+
+        .domain-title span {
+            color: var(--gold-soft);
+        }
+
+        .domain-desc {
+            color: var(--text-muted);
+            font-size: 1.02rem;
+            font-weight: 300;
+            max-width: 780px;
+            margin-bottom: 28px;
+        }
+
+        .meta-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 16px;
+            margin-bottom: 32px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .meta-item label {
+            display: block;
+            font-size: 0.7rem;
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+            color: #6e6b62;
+            margin-bottom: 4px;
+        }
+
+        .meta-item span {
+            font-size: 0.94rem;
+            color: #e8e5dd;
+            font-weight: 400;
+        }
+
+        .card-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 28px;
+            border-radius: 12px;
+            border: 1px solid var(--gold);
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.22), rgba(212, 175, 55, 0.06));
+            color: var(--gold-soft);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.88rem;
+            font-weight: 500;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .btn-primary:hover {
+            background: var(--gold);
+            color: #0b0c10;
+            box-shadow: 0 0 28px rgba(212, 175, 55, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .btn-ghost {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            text-decoration: none;
+            letter-spacing: 0.8px;
+            padding: 10px 16px;
+            transition: color 0.25s ease;
+        }
+        .btn-ghost:hover { color: #ffffff; }
+
+        /* Direct Concierge Footer Section */
+        .concierge {
+            background: rgba(11, 12, 17, 0.85);
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            padding: 40px 32px;
+            margin-bottom: 60px;
+            text-align: center;
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.85);
+        }
+
+        .concierge h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+
+        .concierge p {
+            color: var(--text-muted);
+            font-size: 0.94rem;
+            margin-bottom: 26px;
+        }
+
+        .concierge-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+        }
+
+        .channel-chip {
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 20px;
-        }
-        .card {
-            background: rgba(30, 41, 59, 0.88);
-            border: 1px solid rgba(148, 163, 184, 0.2);
-            border-radius: 20px;
-            padding: 36px 28px;
-            max-width: 560px;
-            width: 100%;
-            text-align: center;
-            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
-            backdrop-filter: blur(12px);
-        }
-        .badge {
-            display: inline-block;
-            background: rgba(34, 197, 94, 0.15);
-            color: #4ade80;
-            padding: 6px 14px;
-            border-radius: 999px;
-            font-size: 0.8rem;
-            font-weight: 700;
-            letter-spacing: 0.6px;
-            margin-bottom: 16px;
-            text-transform: uppercase;
-        }
-        h1 { font-size: 1.85rem; margin-bottom: 10px; color: #ffffff; }
-        p.subtitle { color: #94a3b8; font-size: 0.95rem; margin-bottom: 26px; line-height: 1.5; }
-        .domain-list { list-style: none; margin-bottom: 28px; text-align: left; }
-        .domain-list li {
-            background: rgba(15, 23, 42, 0.75);
-            border: 1px solid rgba(56, 189, 248, 0.25);
-            padding: 14px 18px;
+            gap: 10px;
+            padding: 13px 16px;
             border-radius: 12px;
-            margin-bottom: 10px;
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: #38bdf8;
-            display: flex;
-            justify-content: space-between;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            color: #e6e3db;
+            text-decoration: none;
+            font-size: 0.88rem;
+            transition: all 0.25s ease;
+        }
+
+        .channel-chip:hover {
+            border-color: var(--gold);
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--gold-soft);
+            transform: translateY(-2px);
+        }
+
+        .icon { width: 18px; height: 18px; flex-shrink: 0; }
+
+        footer {
+            text-align: center;
+            padding: 0 0 46px;
+            font-size: 0.78rem;
+            color: #5e5b54;
+            letter-spacing: 1px;
+        }
+
+        /* Inquiry Dialog (Modal) */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 100;
+            background: rgba(3, 3, 5, 0.82);
+            backdrop-filter: blur(12px);
+            display: none;
             align-items: center;
+            justify-content: center;
+            padding: 20px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
         }
-        .domain-list li span.tag {
-            font-size: 0.72rem;
-            color: #cbd5e1;
-            font-weight: 600;
-            background: rgba(56, 189, 248, 0.15);
-            padding: 4px 10px;
-            border-radius: 6px;
+
+        .modal-backdrop.open {
+            display: flex;
+            opacity: 1;
+        }
+
+        .modal-box {
+            background: var(--surface-solid);
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            border-radius: 22px;
+            padding: 36px 30px;
+            max-width: 500px;
+            width: 100%;
+            position: relative;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.95), 0 0 50px rgba(212, 175, 55, 0.1);
+            transform: translateY(18px) scale(0.97);
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .modal-backdrop.open .modal-box {
+            transform: translateY(0) scale(1);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 18px; right: 18px;
+            width: 34px; height: 34px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            background: transparent;
+            color: #9a968b;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .modal-close:hover { color: #fff; border-color: var(--gold); }
+
+        .modal-eyebrow {
+            font-size: 0.7rem;
+            letter-spacing: 2.2px;
             text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 6px;
         }
-        .section-title {
-            text-align: left;
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 0.8px;
-            color: #94a3b8;
-            margin: 18px 0 10px;
-            font-weight: 600;
+
+        .modal-box h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.9rem;
+            color: #fff;
+            margin-bottom: 10px;
         }
-        .contact-grid {
+
+        .modal-box p {
+            font-size: 0.92rem;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+        }
+
+        .modal-links {
             display: flex;
             flex-direction: column;
             gap: 10px;
         }
-        .contact-btn {
+
+        .modal-btn {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            text-decoration: none;
-            padding: 12px 16px;
+            padding: 13px 16px;
             border-radius: 12px;
-            font-weight: 600;
-            font-size: 0.95rem;
-            transition: transform 0.15s ease, opacity 0.2s ease;
-            border: 1px solid transparent;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            background: rgba(255, 255, 255, 0.03);
+            color: #f4f2ec;
+            transition: all 0.25s ease;
         }
-        .contact-btn:hover { transform: translateY(-2px); opacity: 0.95; }
-        .contact-left {
-            display: flex;
-            align-items: center;
-            gap: 12px;
+
+        .modal-btn:hover {
+            border-color: var(--gold);
+            background: rgba(212, 175, 55, 0.12);
+            color: var(--gold-soft);
         }
-        .icon {
-            width: 22px;
-            height: 22px;
-            flex-shrink: 0;
+
+        .modal-btn-left { display: flex; align-items: center; gap: 10px; }
+        .modal-tag { font-size: 0.72rem; letter-spacing: 1px; text-transform: uppercase; opacity: 0.7; }
+
+        @media (max-width: 640px) {
+            header { padding: 64px 0 40px; }
+            .domain-card { padding: 30px 22px; }
+            .concierge { padding: 28px 18px; }
         }
-        .btn-wa { background: rgba(34, 197, 94, 0.15); color: #4ade80; border-color: rgba(34, 197, 94, 0.3); }
-        .btn-call { background: rgba(59, 130, 246, 0.15); color: #60a5fa; border-color: rgba(59, 130, 246, 0.3); }
-        .btn-tg { background: rgba(14, 165, 233, 0.15); color: #38bdf8; border-color: rgba(14, 165, 233, 0.3); }
-        .btn-line { background: rgba(6, 199, 85, 0.15); color: #22c55e; border-color: rgba(6, 199, 85, 0.3); }
-        .action-label {
-            font-size: 0.78rem;
-            opacity: 0.85;
-            background: rgba(255, 255, 255, 0.08);
-            padding: 4px 10px;
-            border-radius: 6px;
-        }
-        .footer { margin-top: 26px; font-size: 0.82rem; color: #64748b; }
     </style>
 </head>
 <body>
-    <div class="card">
-        <div class="badge">Available For Purchase</div>
-        <h1>Premium .AI Domains For Sale</h1>
-        <p class="subtitle">Direct acquisition available for the following domains. Reach out via WhatsApp, Call, Telegram, or LINE.</p>
-        
-        <ul class="domain-list">
-            <li>ithai.ai <span class="tag">For Sale</span></li>
-            <li>maula.ai <span class="tag">For Sale</span></li>
-            <li>mumtaz.ai <span class="tag">For Sale</span></li>
-        </ul>
-
-        <div class="section-title">WhatsApp</div>
-        <div class="contact-grid">
-            <a class="contact-btn btn-wa" href="https://wa.me/66959193513?text=Hi%2C%20I%20am%20interested%20in%20purchasing%20one%20of%20your%20domains%20(ithai.ai%20%2F%20maula.ai%20%2F%20mumtaz.ai)." target="_blank" rel="noopener">
-                <span class="contact-left">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.19-4.96-4.38-.15-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
-                    <span>+66 95 919 3513</span>
-                </span>
-                <span class="action-label">Chat</span>
-            </a>
-            <a class="contact-btn btn-wa" href="https://wa.me/66934736386?text=Hi%2C%20I%20am%20interested%20in%20purchasing%20one%20of%20your%20domains%20(ithai.ai%20%2F%20maula.ai%20%2F%20mumtaz.ai)." target="_blank" rel="noopener">
-                <span class="contact-left">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.19-4.96-4.38-.15-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
-                    <span>+66 93 473 6386</span>
-                </span>
-                <span class="action-label">Chat</span>
-            </a>
-        </div>
-
-        <div class="section-title">Direct Call</div>
-        <div class="contact-grid">
-            <a class="contact-btn btn-call" href="tel:+66959193513">
-                <span class="contact-left">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-                    <span>+66 95 919 3513</span>
-                </span>
-                <span class="action-label">Call</span>
-            </a>
-            <a class="contact-btn btn-call" href="tel:+66934736386">
-                <span class="contact-left">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-                    <span>+66 93 473 6386</span>
-                </span>
-                <span class="action-label">Call</span>
-            </a>
-        </div>
-
-        <div class="section-title">Telegram &amp; LINE</div>
-        <div class="contact-grid">
-            <a class="contact-btn btn-tg" href="https://t.me/mymickeyai" target="_blank" rel="noopener">
-                <span class="contact-left">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
-                    <span>Telegram: @mymickeyai</span>
-                </span>
-                <span class="action-label">Open</span>
-            </a>
-            <a class="contact-btn btn-line" href="https://line.me/R/ti/p/@mymickeyai" target="_blank" rel="noopener">
-                <span class="contact-left">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
-                    <span>LINE: @mymickeyai</span>
-                </span>
-                <span class="action-label">Add</span>
-            </a>
-        </div>
-
-        <div class="footer">Fast &amp; secure transfer &bull; Direct owner contact</div>
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
     </div>
+    <div class="grain"></div>
+
+    <div class="container">
+        <header>
+            <div class="crest"><span class="pulse-dot"></span> Private Digital Vault</div>
+            <h1>Curated .AI Identities</h1>
+            <p class="hero-sub">
+                A confidential collection of short, authoritative, and culturally resonant artificial intelligence domains. Released strictly through direct private negotiation.
+            </p>
+            <div class="divider-line"></div>
+        </header>
+
+        <main class="showcase">
+            <!-- Asset 01: ithai.ai -->
+            <section class="domain-card">
+                <div class="card-top">
+                    <span class="asset-index">Asset No. 01</span>
+                    <span class="asset-status">Private Inquiry Only</span>
+                </div>
+                <h2 class="domain-title">ithai<span>.ai</span></h2>
+                <p class="domain-desc">
+                    An unmistakable digital anchor uniting modern intelligence with Thailand's thriving technological ecosystem. Five letters, effortless global recall, engineered for flagship AI platforms, sovereign tech initiatives, or cross-border ventures rooted in Southeast Asia.
+                </p>
+                <div class="meta-grid">
+                    <div class="meta-item">
+                        <label>Classification</label>
+                        <span>Geo-Tech / Regional AI</span>
+                    </div>
+                    <div class="meta-item">
+                        <label>Length &amp; Rhythm</label>
+                        <span>5 Letters · Phonetic</span>
+                    </div>
+                    <div class="meta-item">
+                        <label>Transfer Protocol</label>
+                        <span>Direct Escrow / Instant Auth</span>
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-primary" onclick="openModal('ithai.ai', 'Geo-Tech Flagship · Southeast Asia AI Identity')">
+                        Initiate Private Inquiry
+                    </button>
+                    <a class="btn-ghost" href="#concierge">Direct Concierge &darr;</a>
+                </div>
+            </section>
+
+            <!-- Asset 02: maula.ai -->
+            <section class="domain-card">
+                <div class="card-top">
+                    <span class="asset-index">Asset No. 02</span>
+                    <span class="asset-status">Private Inquiry Only</span>
+                </div>
+                <h2 class="domain-title">maula<span>.ai</span></h2>
+                <p class="domain-desc">
+                    A name carrying timeless heritage, gravity, and warmth across South Asia, the Middle East, and the global diaspora. Memorable across languages and scripts—ideally suited for a signature conversational assistant, cultural intelligence engine, or category-defining consumer brand.
+                </p>
+                <div class="meta-grid">
+                    <div class="meta-item">
+                        <label>Classification</label>
+                        <span>Heritage / Consumer AI</span>
+                    </div>
+                    <div class="meta-item">
+                        <label>Length &amp; Rhythm</label>
+                        <span>5 Letters · Iconic Recall</span>
+                    </div>
+                    <div class="meta-item">
+                        <label>Transfer Protocol</label>
+                        <span>Direct Escrow / Instant Auth</span>
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-primary" onclick="openModal('maula.ai', 'Timeless Heritage · Iconic Global AI Brand')">
+                        Initiate Private Inquiry
+                    </button>
+                    <a class="btn-ghost" href="#concierge">Direct Concierge &darr;</a>
+                </div>
+            </section>
+
+            <!-- Asset 03: mumtaz.ai -->
+            <section class="domain-card">
+                <div class="card-top">
+                    <span class="asset-index">Asset No. 03</span>
+                    <span class="asset-status">Private Inquiry Only</span>
+                </div>
+                <h2 class="domain-title">mumtaz<span>.ai</span></h2>
+                <p class="domain-desc">
+                    Historically meaning "distinguished," "eminent," and "above the ordinary." A commanding one-word legacy brand built for enterprise advisory, luxury commerce, autonomous analytics, or an institution that refuses to blend into generic naming trends.
+                </p>
+                <div class="meta-grid">
+                    <div class="meta-item">
+                        <label>Classification</label>
+                        <span>Legacy / Enterprise AI</span>
+                    </div>
+                    <div class="meta-item">
+                        <label>Length &amp; Rhythm</label>
+                        <span>6 Letters · Dictionary Grade</span>
+                    </div>
+                    <div class="meta-item">
+                        <label>Transfer Protocol</label>
+                        <span>Direct Escrow / Instant Auth</span>
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-primary" onclick="openModal('mumtaz.ai', 'Distinguished Legacy · Enterprise & Luxury Identity')">
+                        Initiate Private Inquiry
+                    </button>
+                    <a class="btn-ghost" href="#concierge">Direct Concierge &darr;</a>
+                </div>
+            </section>
+        </main>
+
+        <!-- Direct Concierge Desk -->
+        <section id="concierge" class="concierge">
+            <h2>Direct Concierge Desk</h2>
+            <p>Speak directly with the portfolio custodian. All acquisition discussions remain strictly confidential.</p>
+            <div class="concierge-links">
+                <a class="channel-chip" href="https://wa.me/66959193513?text=Hello%2C%20I%20would%20like%20to%20discuss%20a%20private%20acquisition%20from%20your%20.AI%20portfolio." target="_blank" rel="noopener">
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.19-4.96-4.38-.15-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+                    WhatsApp · +66 95 919 3513
+                </a>
+                <a class="channel-chip" href="https://wa.me/66934736386?text=Hello%2C%20I%20would%20like%20to%20discuss%20a%20private%20acquisition%20from%20your%20.AI%20portfolio." target="_blank" rel="noopener">
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.19-4.96-4.38-.15-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+                    WhatsApp · +66 93 473 6386
+                </a>
+                <a class="channel-chip" href="tel:+66959193513">
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    Call · +66 95 919 3513
+                </a>
+                <a class="channel-chip" href="tel:+66934736386">
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    Call · +66 93 473 6386
+                </a>
+                <a class="channel-chip" href="https://t.me/mymickeyai" target="_blank" rel="noopener">
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                    Telegram · @mymickeyai
+                </a>
+                <a class="channel-chip" href="https://line.me/R/ti/p/@mymickeyai" target="_blank" rel="noopener">
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+                    LINE · @mymickeyai
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            &copy; 2026 Private Digital Vault &middot; Confidential Acquisitions &middot; Escrow-Ready Transfers
+        </footer>
+    </div>
+
+    <!-- Interactive Inquiry Modal -->
+    <div id="inquiryModal" class="modal-backdrop" onclick="handleBackdropClick(event)">
+        <div class="modal-box" role="dialog" aria-modal="true">
+            <button class="modal-close" onclick="closeModal()" aria-label="Close dialog">&times;</button>
+            <div class="modal-eyebrow">Confidential Dossier</div>
+            <h3 id="modalDomain">ithai.ai</h3>
+            <p id="modalSubtitle">Select your preferred direct channel to discuss terms and transfer arrangements.</p>
+            <div class="modal-links">
+                <a id="modalWa1" class="modal-btn" href="#" target="_blank" rel="noopener">
+                    <span class="modal-btn-left">WhatsApp · +66 95 919 3513</span>
+                    <span class="modal-tag">Open Chat</span>
+                </a>
+                <a id="modalWa2" class="modal-btn" href="#" target="_blank" rel="noopener">
+                    <span class="modal-btn-left">WhatsApp · +66 93 473 6386</span>
+                    <span class="modal-tag">Open Chat</span>
+                </a>
+                <a class="modal-btn" href="tel:+66959193513">
+                    <span class="modal-btn-left">Direct Call · +66 95 919 3513</span>
+                    <span class="modal-tag">Call</span>
+                </a>
+                <a class="modal-btn" href="https://t.me/mymickeyai" target="_blank" rel="noopener">
+                    <span class="modal-btn-left">Telegram · @mymickeyai</span>
+                    <span class="modal-tag">Message</span>
+                </a>
+                <a class="modal-btn" href="https://line.me/R/ti/p/@mymickeyai" target="_blank" rel="noopener">
+                    <span class="modal-btn-left">LINE · @mymickeyai</span>
+                    <span class="modal-tag">Connect</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal(domain, subtitle) {
+            document.getElementById('modalDomain').textContent = domain;
+            document.getElementById('modalSubtitle').textContent = subtitle + ' — Choose a direct channel below to initiate a confidential discussion.';
+            const msg = encodeURIComponent(`Hello, I am interested in a private acquisition inquiry regarding ${domain}.`);
+            document.getElementById('modalWa1').href = `https://wa.me/66959193513?text=${msg}`;
+            document.getElementById('modalWa2').href = `https://wa.me/66934736386?text=${msg}`;
+            const modal = document.getElementById('inquiryModal');
+            modal.classList.add('open');
+        }
+        function closeModal() {
+            document.getElementById('inquiryModal').classList.remove('open');
+        }
+        function handleBackdropClick(e) {
+            if (e.target.id === 'inquiryModal') closeModal();
+        }
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeModal();
+        });
+    </script>
 </body>
 </html>
